@@ -4,12 +4,10 @@ import { Link, useLocation } from 'react-router-dom'; // Import useLocation
 function Header() {
   const location = useLocation(); 
   const isHomePage = location.pathname === '/';
-
-  // Define navbar classes based on page
   const navClasses = isHomePage
     ? "navbar sticky top-0 z-50 text-white bg-transparent absolute" 
     : "navbar sticky top-0 z-50 bg-base-100 shadow-sm";
-
+    
   return (
     <div className={navClasses}>
       <div className="container mx-auto px-4">

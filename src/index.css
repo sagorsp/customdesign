@@ -33,3 +33,22 @@
 .typeit-cursor {
   color: hsl(var(--p)); 
 }
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .transform-style-preserve-3d {
+    transform-style: preserve-3d;
+  }
+  @keyframes rotate3D {
+    from {
+      transform: rotateY(0deg);
+    }
+    to {
+      transform: rotateY(360deg);
+    }
+  }
+  .animate-rotate3D {
+    animation: rotate3D 25s linear infinite;
+  }
+}
